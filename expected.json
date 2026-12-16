@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "room": "201",
+      "guest": "Jin"
+    },
+    {
+      "room": "201",
+      "guest": "Mina"
+    },
+    {
+      "room": "202",
+      "guest": "Sol"
+    }
+  ],
+  [
+    {
+      "room": "201",
+      "bookings": 2
+    }
+  ]
+]

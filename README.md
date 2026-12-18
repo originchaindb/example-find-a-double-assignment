@@ -1,6 +1,6 @@
 # Find a double assignment
 
-**Hotel operations** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3101) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-double-assignment)
+**Hotel operations** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3101)
 
 **Who else has this room tonight?** A hotel prints keys for the night. Two bookings might be perfectly valid on separate dates, but our file is for a single night.
 
